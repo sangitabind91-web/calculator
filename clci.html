@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100vh;
+            height: 100vh;
+            border-radius: 0 0 10px purple;
+            border: 30px;
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+            background-color: slategrey;
+            
+
+        }
+           .bg-video {
+        position: fixed;
+        top: 0;
+        left: 0;
+        min-width: 100%;
+        min-height: 100%;
+        z-index: -1;
+        object-fit: cover;
+        filter: brightness(0.5);
+        }
+        
+        .calculate{
+            width: 350px;
+            height: 350px;
+            background-color: rgb(186, 240, 222);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px black;
+            margin-left: 500px;
+
+        }
+        h3{
+            margin-left: 30px;
+        }
+        input,button{
+            margin: 15px;
+            padding: 10px;
+            font-size: 10px;
+            background-color: antiquewhite;
+            border-radius: 7px;
+            box-shadow: 0 0 7px salmon;
+        }
+
+
+    </style>
+</head>
+<body>
+    
+    <div class="calculate">
+    <h3>CALCULATOR</h3>
+    <input type="number" id="num1" placeholder="first number">
+    <input type="number" id="num2" placeholder="second number">
+    <br>
+    <button onclick="calculator('+')">+</button>
+    <button onclick="calculator('-')">-</button>
+    <button onclick="calculator('*')">*</button>
+    <button onclick="calculator('/')">/</button>
+    <br>
+    <h3 id="result"result></h3>
+        </div>
+
+          <video autoplay muted loop class="bg-video">
+    <source src="rose.mp4" type="video/mp4">
+
+    <script src="calci.js"></script>
+</body>
+</html>
